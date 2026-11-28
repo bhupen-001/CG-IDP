@@ -1,0 +1,10 @@
+name: martini3-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - mdanalysis
+  - jupyterlab
+  - pip

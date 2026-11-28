@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use or adapt this collection of scripts, please cite the repository and the relevant software and force-field publications."
+title: "MARTINI 3 Topology Modification and Structural Distribution Analysis"
+type: software
+version: 0.1.0
