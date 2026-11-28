@@ -1,7 +1,0 @@
-# Core scientific Python dependencies for the notebooks
-numpy
-matplotlib
-MDAnalysis
-jupyterlab
-
-# Optional: install GROMACS separately using the method appropriate for your OS.
