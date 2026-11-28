@@ -1,0 +1,6 @@
+numpy
+matplotlib
+MDAnalysis
+joblib
+tqdm
+jupyterlab

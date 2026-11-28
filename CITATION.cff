@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the repository and the relevant software and methods."
+title: "MARTINI 3 Molecular Dynamics: Topology Modification, Structural Distributions, Binding Kinetics, and Contact Analysis"
+type: software
+version: 0.2.0
