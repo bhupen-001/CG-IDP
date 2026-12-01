@@ -1,4 +1,4 @@
-# MARTINI 3 IDP-Ligand Binding Dynamics: Topology Modification, Ligand building, Contact Analysis, Binding Kinetics, and Residence times
+# MARTINI 3 IDP-Ligand Binding Dynamics: FF Modification, Contact Analysis, Binding Kinetics, and Residence times
 
 A collection of Python scripts and Jupyter notebooks for selected MARTINI 3 coarse-grained molecular-dynamics workflows. The repository includes force-field topology editing, structural distribution analysis, all-atom/coarse-grained distribution comparison, residue-wise protein–ligand contacts, ligand residence-time analysis, and protein-centric binding metrics.
 
