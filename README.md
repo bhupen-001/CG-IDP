@@ -112,8 +112,6 @@ No input data are included. Depending on the workflow, you may need structure/to
 
 Cite the software and methods used, including MARTINI, GROMACS, and MDAnalysis, as appropriate. If you use this repository, cite its GitHub URL and identify the notebook or script used.
 
-No open-source license is included. Public visibility does not itself grant permission to reuse, modify, or redistribute code. Add a license only after confirming ownership and any institutional or collaborator requirements.
-
 ## Scope and status
 
 This is a collection of research scripts, not a packaged or universally validated software library. The notebooks contain project-specific paths and assumptions and should be adapted, tested, and validated for each new system and scientific question. The scripts have been statically reviewed, but they have not been run end-to-end because the required simulation inputs were not supplied.
